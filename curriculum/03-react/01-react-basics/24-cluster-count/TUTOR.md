@@ -19,6 +19,7 @@ Her question: "Why should a value be computed, not stored?"
 
 - Add `notes: 7` to API and show "Okruhy: 3 · Poznámky: 7". Which value is stored, which computed?
 - Is `clusters.join(", ")` stored or computed?
+- Each cluster gets its own note count. One note can sit in two clusters. Is the notebook's count their sum?
 
 ## Tips
 
