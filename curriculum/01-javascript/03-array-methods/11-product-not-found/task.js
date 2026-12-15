@@ -10,6 +10,11 @@ const products = [
 const wantedId = 2;
 
 const product = products.find((item) => item.id === wantedId);
-console.log(product.name);
+
+if (product === undefined) {
+  console.log("not found");
+} else {
+  console.log(product.name);
+}
 
 // node task.js má s wantedId 9 vypsat: not found
