@@ -10,5 +10,7 @@ const wantedId = 2;
 
 // tvůj kód
 
+const product = products.find((product) => product.id === wantedId);
+console.log(product.name);
 
 // node task.js má vypsat: Tea
