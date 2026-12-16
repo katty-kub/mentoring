@@ -2,7 +2,7 @@
 
 const Stock = ({ name, count }: { name: string; count: number }) => (
   <p>
-    {name}: {count} ks
+    {name}: {count === 0 ? "Vyprodáno" : `${count} ks`}
   </p>
 );
 
