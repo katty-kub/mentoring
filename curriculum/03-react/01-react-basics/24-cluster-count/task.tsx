@@ -1,20 +1,20 @@
 // Bug report (hlášení chyby): karta API ukazuje „Okruhy: 2“, ale clusters (okruhy) má tři.
 // Oprav to tak, aby se to stát znovu nemohlo.
 
-type Notebook = { id: string; name: string; clusters: string[]; clusterCount: number };
+type Notebook = { id: string; name: string; clusters: string[] };
 
 const notebooks: Notebook[] = [
-  { id: "starter", name: "Starter", clusters: ["React", "TypeScript", "CSS"], clusterCount: 3 },
-  { id: "api", name: "API", clusters: ["Základy", "REST", "Auth"], clusterCount: 2 },
-  { id: "backend", name: "Backend", clusters: ["Node.js", "PostgreSQL"], clusterCount: 2 },
-  { id: "frontend", name: "Frontend", clusters: [], clusterCount: 0 },
+  { id: "starter", name: "Starter", clusters: ["React", "TypeScript", "CSS"] },
+  { id: "api", name: "API", clusters: ["Základy", "REST", "Auth"] },
+  { id: "backend", name: "Backend", clusters: ["Node.js", "PostgreSQL"] },
+  { id: "frontend", name: "Frontend", clusters: [] },
 ];
 
 const NotebookCard = ({ notebook }: { notebook: Notebook }) => (
   <li>
     <h2>{notebook.name}</h2>
     <p>{notebook.clusters.join(", ")}</p>
-    <p>Okruhy: {notebook.clusterCount}</p>
+    <p>Okruhy: {notebook.clusters.length}</p>
   </li>
 );
 
