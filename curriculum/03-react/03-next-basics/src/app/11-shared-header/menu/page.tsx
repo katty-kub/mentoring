@@ -1,10 +1,3 @@
-import { MenuHeader } from "../_parts/MenuHeader";
-
-const Page = () => (
-  <div>
-    <MenuHeader />
-    <p>Seznam produktů</p>
-  </div>
-);
+const Page = () => <p>Seznam produktů</p>;
 
 export default Page;
