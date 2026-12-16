@@ -1,6 +1,6 @@
 // Skoro každý Avatar má size 48. Ať se prop (vstup) size psát nemusí. Bez size má Avatar 48.
 
-const Avatar = ({ name, size }: { name: string; size: number }) => {
+const Avatar = ({ name, size = 48 }: { name: string; size?: number }) => {
   const circle = {
     width: size,
     height: size,
@@ -15,8 +15,8 @@ const Avatar = ({ name, size }: { name: string; size: number }) => {
 
 export const Task = () => (
   <div>
-    <Avatar name="Eva" size={48} />
-    <Avatar name="Petr" size={48} />
+    <Avatar name="Eva" />
+    <Avatar name="Petr" />
     <Avatar name="Jana" size={96} />
   </div>
 );
