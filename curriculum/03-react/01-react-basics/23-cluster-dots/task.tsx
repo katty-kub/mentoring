@@ -1,6 +1,8 @@
 // Na kartě notebooku (sešitu) ukaž jeho clusters (okruhy). Každý okruh má tečku ve své barvě.
 // tečka: <span style={{ display: "inline-block", width: 8, height: 8, borderRadius: "50%" }} />
 
+
+
 type Cluster = { id: string; name: string; color: string };
 type Notebook = { id: string; name: string; notes: number; clusters: Cluster[] };
 
@@ -40,6 +42,22 @@ const notebooks: Notebook[] = [
 const NotebookCard = ({ notebook }: { notebook: Notebook }) => (
   <li>
     <h2>{notebook.name}</h2>
+    <ul>
+      {notebook.clusters.map((cluster) => (
+        <li key={cluster.id}>
+          <span
+            style={{
+              display: "inline-block",
+              width: 8,
+              height: 8,
+              borderRadius: "50%",
+              background: cluster.color,
+            }}
+          />{" "}
+          {cluster.name}
+        </li>
+      ))}
+    </ul>
     <p>Poznámky: {notebook.notes}</p>
   </li>
 );
