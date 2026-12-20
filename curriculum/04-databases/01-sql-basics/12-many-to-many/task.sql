@@ -1,0 +1,7 @@
+-- Vytvoř chovatel. Použij id podle úkolu 06, povinné jmeno jako text
+-- a povinné datum_nastupu jako datum. Spusť ../data/03-chovatele.sql.
+-- Podle obrázku v THEORY.md popiš všechny dvojice slovy, jednu na řádek.
+-- Proč nestačí jeden chovatel_id ve zvire ani jedno zvire_id v chovatel?
+--
+-- Hotovo, když: máš 12 chovatelů, čtyři popsané dvojice a příklad pro oba směry.
+-- Piš pod tento řádek.

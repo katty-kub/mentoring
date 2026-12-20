@@ -1,0 +1,9 @@
+-- Napiš čtyři samostatné dotazy nad vybeh. Před spuštěním odhadni výsledky.
+-- 1. Všechny sloupce všech výběhů.
+-- 2. Jen názvy všech výběhů.
+-- 3. Jen názvy venkovních výběhů.
+-- 4. Názvy a rozlohy všech výběhů od největšího k nejmenšímu.
+--
+-- Hotovo, když: dostaneš 10, 10, 7 a 10 řádků.
+-- Poslední výsledek začíná Savanou (5000) a končí Rezervou (400).
+-- Piš pod tento řádek.

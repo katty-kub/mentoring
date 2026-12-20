@@ -1,0 +1,7 @@
+-- Vypiš jedním dotazem id zvířete, jeho jméno, druh a název výběhu.
+-- Seřaď výsledky podle id zvířete. Název výběhu do zvire nepřidávej.
+-- Kde je ve výsledku Rezerva? Vysvětli proč.
+--
+-- Hotovo, když: máš 40 řádků. Simba i Nala bydlí na Savaně.
+-- Kiki (ara) je ve Voliéře, Kiki (surikata) v Poušti.
+-- Piš pod tento řádek.

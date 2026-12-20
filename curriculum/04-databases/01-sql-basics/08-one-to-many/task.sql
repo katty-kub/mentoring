@@ -1,0 +1,11 @@
+-- Vytvoř tabulku zvire. Použij stejné pravidlo pro id jako u výběhu.
+-- Povinné jsou jmeno a druh (text), hmotnost_kg (NUMERIC(9,3)) a vybeh_id (celé číslo).
+-- datum_narozeni je datum. Může být neznámé.
+-- Vlož tyto dva řádky. Hodnoty se řídí pořadím sloupců v tvém příkazu:
+-- id | jmeno | druh | hmotnost_kg | vybeh_id | datum_narozeni
+--  1 | Simba | lev  |     190.500 |        1 | 2019-05-14
+--  2 | Nala  | lev  |     136.200 |        1 | neznámé
+-- Vypiš zvířata výběhu č. 1. Vysvětli rozdíl mezi id a vybeh_id.
+--
+-- Hotovo, když: máš dva lvy, jeden společný výběh a u Naly opravdu chybí datum.
+-- Piš pod tento řádek.

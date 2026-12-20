@@ -7,6 +7,8 @@ React task (`task.tsx`): stránka ukáže `stránka má ukázat`, console (konzo
 je bez varování (F12) a `npx tsc` nevypíše nic.
 React task s řádkem `po …` (`po kliku`, `po napsání`): udělej to na stránce. Má ukázat, co řádek říká.
 Next task: stránky ukážou, co říkají jejich comments, a `npm run build` projde bez chyby.
+SQL task: v commitu je tvůj `task.sql` s odpověďmi a pozorováním podle „Hotovo, když“.
+Od úkolu 02 v něm nech i svoje dotazy. Na konci přidej vlastní `SUMMARY.md`.
 Predict (předpověz) tasky `má vypsat` nemají: tam musí mít každý řádek tvůj tip.
 Git tasky v onboardingu ho nemají taky. Hotovo: odpovědi jsou v commitu
 a příkaz z řádku `Hotovo, když` ukáže, co má.
@@ -298,6 +300,44 @@ Všechno dohromady:
 17. `03-react/03-next-basics/src/app/17-capstone`
 18. Napiš `03-react/03-next-basics/SUMMARY.md`: svůj tahák.
 
+## Level 4: Databases (databáze)
+
+### 01 SQL basics (základy SQL)
+
+Postav si vlastní zoo v PostgreSQL. [Jak pracovat s úkoly](../README.md#databáze-vlastní-zoo).
+Tenhle modul můžeš začít samostatně. Uvnitř dodrž pořadí: pokračuješ ve stejné databázi.
+
+Od prvního obrázku po připojení:
+
+1. [04-databases/01-sql-basics/01-database-basics](04-databases/01-sql-basics/01-database-basics/THEORY.md)
+2. [04-databases/01-sql-basics/02-first-neon-project](04-databases/01-sql-basics/02-first-neon-project/THEORY.md)
+3. [04-databases/01-sql-basics/03-connect-vscode](04-databases/01-sql-basics/03-connect-vscode/THEORY.md)
+
+Sloupce, klíče a čtení dat:
+
+4. [04-databases/01-sql-basics/04-column-types](04-databases/01-sql-basics/04-column-types/THEORY.md)
+5. [04-databases/01-sql-basics/05-first-table](04-databases/01-sql-basics/05-first-table/THEORY.md)
+6. [04-databases/01-sql-basics/06-primary-key](04-databases/01-sql-basics/06-primary-key/THEORY.md)
+7. [04-databases/01-sql-basics/07-select-rows](04-databases/01-sql-basics/07-select-rows/THEORY.md)
+
+Výběhy a zvířata (1:N):
+
+8. [04-databases/01-sql-basics/08-one-to-many](04-databases/01-sql-basics/08-one-to-many/THEORY.md)
+9. [04-databases/01-sql-basics/09-foreign-key](04-databases/01-sql-basics/09-foreign-key/THEORY.md)
+10. [04-databases/01-sql-basics/10-join-tables](04-databases/01-sql-basics/10-join-tables/THEORY.md)
+11. [04-databases/01-sql-basics/11-move-animal](04-databases/01-sql-basics/11-move-animal/THEORY.md)
+
+Chovatelé a zvířata (M:N):
+
+12. [04-databases/01-sql-basics/12-many-to-many](04-databases/01-sql-basics/12-many-to-many/THEORY.md)
+13. [04-databases/01-sql-basics/13-junction-table](04-databases/01-sql-basics/13-junction-table/THEORY.md)
+14. [04-databases/01-sql-basics/14-join-many-to-many](04-databases/01-sql-basics/14-join-many-to-many/THEORY.md)
+
+Všechno dohromady:
+
+15. [04-databases/01-sql-basics/15-zoo-capstone](04-databases/01-sql-basics/15-zoo-capstone/THEORY.md)
+16. Napiš `04-databases/01-sql-basics/SUMMARY.md`: svůj tahák s obrázkem vztahů.
+
 ## Co přijde dál
 
 Další tasky připravuje tvůj mentor.
@@ -345,7 +385,7 @@ Každý modul vede od čtení kódu k tomu, že ho napíšeš sama.
 
 | Type | Co děláš |
 |---|---|
-| **Guided** (s návodem) | jdeš podle kroků, jen v onboardingu |
+| **Guided** (s návodem) | jdeš podle kroků v onboardingu nebo při nastavení Neonu a VS Code |
 | **Predict** (předpověz) | čteš kód, napíšeš, co vypíše, spustíš ho, vysvětlíš překvapení |
 | **Modify** (uprav) | změníš funkční kód, aby dělal něco nového |
 | **Parsons** (poskládej) | seřadíš zamíchané řádky. Jeden řádek tam nepatří |

@@ -1,0 +1,8 @@
+-- Přidej do vybeh celočíselný primární klíč id. Pravidlo číslování je v THEORY.md.
+-- Sama vlož první výběh: id 10, název Rezerva, 400 m², venkovní.
+-- Tipni, co se stane při druhém spuštění tvého vložení. Ověř a vysvětli chybu.
+-- Potom otevři ../data/01-vybehy.sql. Spusť celý soubor jednou na zoo.
+-- Vypiš všechny výběhy. Proč má Rezerva jen jeden řádek?
+--
+-- Hotovo, když: máš 10 výběhů s různými id a rozlišíš číslování od kontroly.
+-- Piš pod tento řádek.

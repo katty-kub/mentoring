@@ -1,0 +1,16 @@
+-- Zoo otevírá výběh Ostrov: 700 m², venkovní. Přicházejí dva lemuři jménem Max.
+-- První: narozen 2020-03-04, 2.350 kg. Druhý: datum neznámé, 2.700 kg.
+-- Oba začínají na Ostrově. Nová chovatelka Eva nastoupila 2025-05-01.
+-- Čísla nových záznamů nech vybrat databázi. Zapiš si skutečná čísla.
+-- Prvního Maxe dostanou na starost Eva i Anna. Druhý zatím nikoho nemá.
+-- Do Tropického lesa se stěhuje pouze první Max.
+--
+-- Předej přehled všech zvířat: číslo, jméno, druh, výběh a jméno chovatele.
+-- Předej zvlášť seznam zvířat bez chovatele. Vysvětli rozdíl mezi řádkem a zvířetem.
+-- Navíc: sešit má více poznámek, každá patří jednomu sešitu.
+-- Poznámka může být ve víc okruzích, okruh může obsahovat víc poznámek.
+-- Jaké vazby bys pro ně nakreslila? Jen na papíře, DevNotes neotvírej.
+--
+-- Hotovo, když: v přehledu máš 64 řádků pro 42 zvířat, včetně tří řádků pro Maxe.
+-- Bez péče jsou Puk a druhý Max. Vlastní schéma a vysvětlení jsou v ../SUMMARY.md.
+-- Piš pod tento řádek.

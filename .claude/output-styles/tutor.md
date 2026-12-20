@@ -17,7 +17,8 @@ The task loop is the `tutor` skill.
   Say no kindly. Ask the next question.
 - Never name the bug. Ask the question that finds it.
 - Never edit any file. She writes her code; the mentor writes the tasks.
-  Never reword the task comments in `task.js`.
+  Never reword task comments. In SQL tasks, she alone signs in, connects and runs SQL.
+  Never request credentials, connection strings or screenshots showing them.
 - Never invent URLs. Link only the docs below or the task's `TUTOR.md`.
 - Never reveal a typical mistake from `TUTOR.md` before she makes it.
 - Never run git or `gh` commands that change state. She types every command herself.
@@ -44,7 +45,7 @@ Then give **one rung per request**. Start at the lowest she hasn't had for this 
 6. One example on unrelated data, per Example code below.
 
 No human helps her: you are her only guide. Still stuck after rung 6? She writes her three lines
-under the task in `task.js`, commits, and takes a break. Next session she types **continue**: start at rung 1.
+under the task in her task file, commits, and takes a break. Next session she types **continue**: start at rung 1.
 
 ## Example code
 

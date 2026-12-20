@@ -1,0 +1,10 @@
+-- Napiš dotazy pro obě strany vztahu. Zobrazuj jména, ne jen čísla.
+-- 1. Kdo se stará o Simbu?
+-- 2. O která zvířata pečuje Anna? Ve kterých výbězích ta zvířata teď bydlí?
+-- 3. Vypiš všechny dvojice zvíře a chovatel.
+-- 4. Zachovej i zvířata bez chovatele. Vysvětli rozdíl v počtu řádků.
+-- 5. Který chovatel nemá žádné zvíře?
+--
+-- Hotovo, když: u Simby vidíš Annu, Petra a Janu, u Anny tři zvířata ve dvou výbězích.
+-- U 3 a 4 máš 60 a 61 řádků. Bez dvojice zůstali Puk a Adam, každý v jiném výsledku.
+-- Piš pod tento řádek.

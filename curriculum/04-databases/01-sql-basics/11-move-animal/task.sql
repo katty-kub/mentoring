@@ -1,0 +1,8 @@
+-- Vyhledej obě Kiki. Ukaž v náhledu jen aru. Přesuň jen ji do Pralesa.
+-- Přejmenuj výběh Prales na Tropický les. Jeho číslo se nesmí změnit.
+-- Před každou změnou ověř, že vybíráš správný jediný řádek.
+-- Použij znovu svůj dotaz z úkolu 10 a vysvětli, co se změnilo u ostatních zvířat.
+--
+-- Hotovo, když: obě změny se dotkly každá jediného řádku.
+-- V Tropickém lese vidíš šest zvířat včetně ary. Druhá Kiki je pořád v Poušti.
+-- Piš pod tento řádek.

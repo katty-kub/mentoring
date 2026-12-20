@@ -1,0 +1,6 @@
+-- Připoj VS Code podle THEORY.md. Napiš sem oba dotazy z minulého úkolu.
+-- Spusť je zvlášť a společně. Co se spustí, když nic neoznačíš?
+-- Vysvětli, podle čeho poznáš, že oba editory používají tutéž zoo.
+--
+-- Hotovo, když: znáš rozdíl mezi jedním a dvěma výsledky a umíš vybrat spojení.
+-- Pod zadání patří jen dotazy a odpovědi v komentářích. Žádné přihlašovací údaje.
