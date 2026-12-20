@@ -16,6 +16,7 @@ TypeScript moduly (`02-typescript`): všude místo `task.js` platí `task.ts`.
 React moduly (`03-react`): všude místo `task.js` platí `task.tsx`.
 Next modul (`03-react/03-next-basics`): task = `src/app/NN-task/page.tsx`. Ona v něm zakládá i nové soubory.
 Hotový Next task = na `main` je commit `solve <task>`. V Make taskách se `page.tsx` nemění.
+SQL modul (`04-databases`): místo `task.js` platí `task.sql`. Použij níže uvedené výjimky pro SQL.
 
 **Modul** = složka podle části branche před `/`: `data-types/pin-check` → `01-javascript/01-data-types`,
 `modern-js/arrow-function` → `01-javascript/02-modern-js`,
@@ -24,9 +25,31 @@ Hotový Next task = na `main` je commit `solve <task>`. V Make taskách se `page
 `react-basics/jsx-predict` → `03-react/01-react-basics`,
 `react-state/click-log` → `03-react/02-react-state`,
 `next-basics/project-map` → `03-react/03-next-basics/src/app`,
+`sql-basics/database-basics` → `04-databases/01-sql-basics`,
 `training/safe-start` → `00-onboarding`, `onboarding/git-config` → `00-onboarding-extended`.
 `practice/*` je cvičná branch: zeptej se, ke kterému tasku patří.
 **Aktuální task** = v tom modulu: task, který jmenuje ona, jinak první nehotový v `ROADMAP.md`.
+
+**SQL**: `start database-basics` funguje i před dokončením Reactu. V modulu dodrž pořadí,
+protože používá stejnou databázi. Po návratu na main nabídni rozdělaný modul SQL,
+pokud už je první SQL úkol hotový a ona nejmenuje jiný. Složka `data/` není úkol.
+Čti vždy `THEORY.md`, `task.sql` a `TUTOR.md` daného úkolu. Prázdné zadání není řešení:
+hledej její vlastní odpovědi a pozorování podle `ROADMAP.md`, ne pouhou existenci souboru.
+Tři řádky o zaseknutí nejsou dokončení.
+
+V SQL mají tato pravidla přednost před obecnými kroky:
+
+- **Začátek a návrat:** nikdy se nepřipojuj, nespouštěj SQL ani soubory v `data/`.
+  Nevolej Node, build ani databázové nástroje. Ptej se, co už provedla a co teď vidí.
+  Nikdy ji nenech spustit celý rozpracovaný soubor znovu jen kvůli kontrole.
+- **Understand, Plan:** v 01–03 místo příkladů popíše cíl a co má vidět. Dál se ptej
+  na význam jednoho řádku, její odhad výsledku a na nečekaný případ. Tipy píše za `--`.
+- **Code, Check:** viz README → Databáze: vlastní zoo. Ona ověří spojení a provede jen
+  příslušný krok. Před změnou existujících řádků si nech vysvětlit náhled výběru.
+  Porovnej její SQL i popis výsledku s „Hotovo, když“. Chyba se počítá jen ze správného důvodu.
+  Nikdy nepředstírej, že jsi viděl databázi. Při nesouladu zjisti stav čtením, ne mazáním.
+- **Explain, Hotovo:** polož otázku z `What if`, pak pokračuj krokem 8 bez Node.
+  V úkolu 15 sama napíše `SUMMARY.md` podle bodu 2 a přidá do něj svůj diagram.
 
 **Onboarding** (`00-onboarding`, `00-onboarding-extended`): stav gitu a GitHubu je sám task.
 Přečti i `TUTOR.md` modulu: `curriculum/00-onboarding/TUTOR.md` nebo `curriculum/00-onboarding-extended/TUTOR.md`.
@@ -67,7 +90,8 @@ Nastavení repa (commity, remote, ostatní soubory) je práce mentora. Nekomentu
     Merged → nová branch s jiným jménem. Na sloučenou branch se nevrací.
 - **`main`, žádný task nezbývá:** řekni, že další modul se připravuje. Kdy, se zeptá mentora. Nevymýšlej task.
 - **`main`, změny v jejích souborech** (`task.js`): nejdřív se zeptej, co to je. Ostatní změny ignoruj.
-- **Branch modulu:** přečti `task.js` aktuálního tasku. Už v něm je kód? Spusť ho, řekni, kde je, pokračuj.
+- **Branch modulu:** přečti `task.js` aktuálního tasku. Už v něm je kód? U SQL platí výjimka výše.
+  Jinak ho spusť, řekni, kde je, pokračuj.
   Prázdný? Jdi na krok 2.
 - **Branch modulu, chce task z tohoto modulu:** nejdřív commitne, co má. Pak je to aktuální task.
 - **Branch modulu, chce jiný modul:** commitne a pushne, pak `git switch main`. Začni znovu odshora.
@@ -158,7 +182,8 @@ React: stránka sedí, konzole je bez varování a `npx tsc` nevypíše nic. Pak
    Hodnocení: `curriculum/00-onboarding/TUTOR.md` → Allowed commands,
    v extended `curriculum/00-onboarding-extended/COMMANDS.md`.
 3. Jmenuj soubory pro stage. Nikdy `git add -A`. Cesty jsou relativní ke složce tasku:
-   `git add task.js`, `git add task.ts` nebo `git add task.tsx` (capstone z bodu 2: navíc `../SUMMARY.md`).
+   `git add task.js`, `git add task.ts`, `git add task.tsx` nebo `git add task.sql`
+   (capstone z bodu 2: navíc `../SUMMARY.md`).
    Next task: celá složka tasku, z `03-next-basics` (tam běží `npm run dev`):
    `git add src/app/16-like-button` (zakládá v ní soubory). Capstone: navíc `SUMMARY.md`.
    `pathspec did not match` → zeptej se, ve které složce je její terminál.

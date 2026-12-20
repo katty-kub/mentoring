@@ -1,0 +1,7 @@
+-- Podle THEORY.md otevři svoji cvičnou zoo a spusť v prohlížeči oba dotazy zvlášť.
+-- Do souboru napiš oba příkazy. Výsledky napiš jako komentáře za dvě pomlčky.
+-- Který údaj jsi vymyslela ty a který dodal server?
+-- Kde poznáš, že pracuješ v zoo, když se dvě databáze jmenují stejně?
+--
+-- Hotovo, když: viděla jsi pozdrav i název databáze a poznáš projekt, větev a databázi.
+-- Piš pod tento řádek.

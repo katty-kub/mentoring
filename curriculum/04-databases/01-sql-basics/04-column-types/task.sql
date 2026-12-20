@@ -1,0 +1,10 @@
+-- Vyber typ pro plochu v celých m², jméno, hmotnost v kg včetně gramů,
+-- venkovní výběh ano/ne, datum narození a místní datum s časem krmení.
+-- Ke každé volbě napiš příklad hodnoty a důvod.
+-- Co by se v uloženém věku každý rok změnilo? A v datu narození?
+--
+-- Nejdřív tipni výsledky obou převodů z THEORY.md. Pak je spusť ve VS Code.
+-- Zkus převést '0.057' na typ pro hmotnost zvířete a '2025-02-30' na datum.
+--
+-- Hotovo, když: vysvětlíš šest voleb, rozdíl u 007 a odmítnutí data.
+-- Chybný pokus nakonec ponech pouze v komentáři. Piš pod tento řádek.

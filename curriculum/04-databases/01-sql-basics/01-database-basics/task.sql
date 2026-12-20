@@ -1,0 +1,9 @@
+-- Na recepci přidáš lva jen do pole v otevřené stránce.
+-- Co uvidí kolegyně na jiném počítači? Co se stane po obnovení stránky?
+-- Popiš, co by se muselo stát, aby nového lva viděly obě.
+--
+-- Kamarádka uloží do souboru příkaz pro přidání zebry a zavře editor.
+-- Co teď najdeš v databázi? Co kdyby příkaz před zavřením úspěšně provedla?
+--
+-- Hotovo, když: v odpovědích pod zadáním rozlišíš soubor, klienta a databázi.
+-- Piš pod tento řádek. Každou odpověď začni dvěma pomlčkami.

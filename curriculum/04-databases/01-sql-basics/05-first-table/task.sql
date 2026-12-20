@@ -1,0 +1,9 @@
+-- Vytvoř tabulku vybeh. Jeden řádek bude jeden výběh.
+-- Všechny tři údaje jsou povinné:
+-- nazev (text), rozloha_m2 (celé metry čtvereční), venkovni (ano/ne).
+-- Zatím bez id. Vypiš tabulku a porovnej názvy sloupců se zadáním.
+-- Zkus převést text 'velký' na typ rozlohy. Zapiš důvod odmítnutí do komentáře.
+-- Je neznámá rozloha totéž co nula? Proč?
+--
+-- Hotovo, když: vidíš tři správně pojmenované povinné sloupce a žádné řádky.
+-- Piš pod tento řádek.

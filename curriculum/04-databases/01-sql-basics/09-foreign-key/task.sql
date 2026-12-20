@@ -1,0 +1,11 @@
+-- Přidej ke zvire.vybeh_id cizí klíč na vybeh.id s výchozím chováním při mazání.
+-- Pokračuj jen po úspěšném přidání. U každého pokusu nejprve napiš svůj tip.
+-- 1. Vlož lva: id 3, Roko, lev, 171.000 kg, neznámé datum narození, výběh 999.
+-- 2. Jen po odmítnutí kvůli cizímu klíči ověř oba lvy a výběh 1 pomocí SELECT.
+--    Zkus smazat jen výběh s id 1. Pokud něco nečekaně prošlo, zastav se.
+-- 3. Vlož stejného Roka do výběhu 1. Ověř, že tam bydlí tři lvi.
+-- Neúspěšné příkazy zapiš jako komentáře. Každý pokus spouštěj zvlášť.
+-- Pak jednou spusť ../data/02-zvirata.sql. Zkontroluj všechna zvířata.
+--
+-- Hotovo, když: vysvětlíš obě odmítnutí a v zoo je 40 zvířat včetně tří lvů.
+-- Piš pod tento řádek.

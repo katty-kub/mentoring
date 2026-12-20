@@ -1,0 +1,9 @@
+-- Vytvoř chovatel_zvire se sloupci chovatel_id a zvire_id.
+-- Odkazy musí existovat. Každá dvojice je jedinečná. Jednotlivá čísla se opakovat smí.
+-- Ulož čtyři dvojice z obrázku v úkolu 12. Čísla dohledej v obou tabulkách.
+-- Tipni a zkus zvlášť: znovu stejnou dvojici, potom Simbu s chovatelem č. 999.
+-- Ponech chybné pokusy v komentářích. Co bránilo každému z nich?
+-- Spusť ../data/04-chovatele-zvirata.sql. Ověř počet dvojic v panelu výsledků.
+--
+-- Hotovo, když: máš 60 dvojic, prošla opakovaná čísla a rozlišíš dvě různá odmítnutí.
+-- Piš pod tento řádek.

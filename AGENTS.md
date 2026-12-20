@@ -1,7 +1,7 @@
 # AGENTS.md
 
 A beginner learns to program here. Every file is for her. Her guide: `README.md`.
-She reads code well; writing it is hard. Order: JS → TypeScript → React (TS) → Node + Express (TS).
+She reads code well; writing it is hard. Order: JS → TypeScript → React (TS) → SQL → Node + Express (TS).
 
 ## Rules
 
@@ -15,6 +15,9 @@ She reads code well; writing it is hard. Order: JS → TypeScript → React (TS)
 - Next task: `src/app/NN-task/page.tsx`, same rules. `npm run build` passes from day one.
   A server/client error appears only after her change: Modify, never Fix-the-bug.
 - `TUTOR.md`: hints for the tutor, never the answer.
+- Level 4 SQL: one `THEORY.md`, `task.sql` and `TUTOR.md` per task. Theory can model syntax
+  on unrelated data. Use `--` comments (≤ 100 chars) for prompts and leave room for her work.
+  The shared `data/` folder holds prepared inserts only. Student workflow: README → Databáze.
 - Docs: short imperative sentences. Each rule in one file; link, don't repeat.
 
 ## Language
@@ -25,6 +28,8 @@ She reads code well; writing it is hard. Order: JS → TypeScript → React (TS)
   Never the other way round. Everyday words are plain Czech, no English.
   Test: does she meet it as a term in docs or errors? If not, Czech: `vypiš`, `kód`, `Jinak vypiš`.
 - Code, names, commands and printed output stay English.
+- SQL module exception: `THEORY.md` and SQL comments are Czech. Zoo identifiers are Czech
+  without diacritics; table names are singular. Join table names follow alphabetical order.
 - `TUTOR.md` stays English. The tutor says its tips and questions in Czech.
 
 ## Mentors
@@ -38,7 +43,8 @@ She reads code well; writing it is hard. Order: JS → TypeScript → React (TS)
 - Your PR titles follow `COMMITS.md` too. In `clean-history` she rewords every other title on `main`.
 - No open PR and no extra branch while she is in `clean-history`.
   Delete your branch after merge until she turns on auto-delete in `squash-merge`.
-- `.claude/settings.json` sets the Tutor style and blocks edits to `task.js`, `task.ts`, `task.tsx` and Next `src/app/`, `public/`. Deny always wins.
+- `.claude/settings.json` sets the Tutor style and blocks edits to `task.js`, `task.ts`, `task.tsx`,
+  `task.sql`, SQL data and Next `src/app/`, `public/`. Deny always wins.
 - To write tasks with Claude: set `outputStyle` in the gitignored `.claude/settings.local.json`.
   Edit `task.js` in your editor. Claude drafts them in `.tasks/<topic>/drafts/`.
 - `.tasks/` is the mentor's gitignored workspace. Never commit it.

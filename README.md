@@ -195,8 +195,29 @@ Pořadí tasků: [curriculum/ROADMAP.md](curriculum/ROADMAP.md).
 
 Tutorovi můžeš psát i česky.
 
-V každé složce tasku: `task.js` (v TypeScriptu `task.ts`, v Reactu `task.tsx`) je tvůj. Svůj kód piš pod comments (komentáře) se zadáním. Ty neměň.
+V každé složce tasku: `task.js` (v TypeScriptu `task.ts`, v Reactu `task.tsx`, v SQL `task.sql`) je tvůj. Svůj kód piš pod comments (komentáře) se zadáním. Ty neměň.
 `TUTOR.md` jsou nápovědy pro tutora. Nečti ho: zkazíš si tím nápovědy.
+
+## Databáze: vlastní zoo
+
+Napiš tutorovi **start database-basics**. Nepotřebuješ předchozí zkušenosti s Neonem.
+První branch (větev) je `sql-basics/database-basics`. Dál pokračuj podle
+[pořadí SQL](curriculum/ROADMAP.md#level-4-databases-databáze). Všechny úkoly používají stejnou zoo.
+
+1. **Pochop:** přečti si `THEORY.md`, potom zadání v `task.sql`. Ukázky z teorie jen čti,
+   pokud tě úkol nevyzve k vyzkoušení. Vysvětli, co má znamenat jeden řádek.
+2. **Naplánuj:** pod zadání do `task.sql` piš své tipy a plán jako komentáře za `--`.
+3. **Proveď:** v prvním úkolu jen odpovídej. Druhý tě provede webem, třetí připojením
+   [VS Code](curriculum/04-databases/01-sql-basics/03-connect-vscode/THEORY.md).
+   Pak už piš a spouštěj SQL ve VS Code. Tutor se ptá, databázi ovládáš ty.
+4. **Zkontroluj:** porovnej skutečný výsledek s „Hotovo, když“. I u očekávané chyby
+   ověř, proč nastala. Chybný pokus ponech zakomentovaný. Při návratu nejdřív přečti,
+   co už v zoo je. Uložení souboru ani přepnutí větve v Gitu data nevrátí.
+5. **Vysvětli:** napiš do komentáře, co jsi viděla a proč. Řekni to i tutorovi.
+   Do commitu patří tvůj `task.sql`, na konci modulu navíc vlastní `SUMMARY.md`.
+
+Připravená data spouštěj jen na výzvu úkolu a jen v projektu `mentoring-zoo`.
+Pokud si nejsi jistá, kde jsi, zastav se. Neposílej hesla ani připojovací řetězce.
 
 ## Jak vyřešit task: pět kroků
 
