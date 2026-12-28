@@ -5,5 +5,7 @@ const prices = [49, 65, 45];
 
 // tvůj kód
 
+const cheapPrices = prices.filter((price) => price < 50);
+console.log(cheapPrices);
 
 // node task.js má vypsat: [ 49, 45 ]
