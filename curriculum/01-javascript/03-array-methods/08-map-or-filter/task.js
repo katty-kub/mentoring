@@ -3,7 +3,7 @@
 
 const prices = [49, 65, 45];
 
-const cheapPrices = prices.map((price) => price < 50);
+const cheapPrices = prices.filter((price) => price < 50);
 
 console.log(cheapPrices);
 
