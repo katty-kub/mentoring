@@ -3,7 +3,7 @@
 const Cart = ({ items }: { items: string[] }) => (
   <div>
     <h2>Košík</h2>
-    {items.length && <p>Položek: {items.length}</p>}
+    {items.length > 0 && <p>Položek: {items.length}</p>}
     {items.length === 0 && <p>Košík je prázdný</p>}
   </div>
 );
