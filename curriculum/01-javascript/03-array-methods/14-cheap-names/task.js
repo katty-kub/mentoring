@@ -9,5 +9,10 @@ const products = [
 
 // tvůj kód
 
+const cheapNames = products
+  .filter((product) => product.price < 50)
+  .map((product) => product.name);
+
+console.log(cheapNames);
 
 // node task.js má vypsat: [ 'Tea', 'Cake' ]
