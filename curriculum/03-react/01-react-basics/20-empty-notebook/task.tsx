@@ -12,7 +12,7 @@ const notebooks: Notebook[] = [
 const NotebookCard = ({ notebook }: { notebook: Notebook }) => (
   <li>
     <h2>{notebook.name}</h2>
-    <p>Poznámky: {notebook.notes}</p>
+    <p>{notebook.notes === 0 ? "Zatím žádné poznámky" : `Poznámky: ${notebook.notes}`}</p>
   </li>
 );
 
