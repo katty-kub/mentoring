@@ -8,11 +8,11 @@
 // D: const MenuList = () => <ul>{menu.map((m) => <li key={m.id}>{m.name}</li>)}</ul>;
 // E: const Hours = () => <p>{readFileSync("hours.txt", "utf8")}</p>;
 //
-// A → tip:
-// B → tip:
-// C → tip:
-// D → tip:
-// E → tip:
+// A → tip: server, jen ukáže cenu z props
+// B → tip: client, má useState (state)
+// C → tip: client, má onChange (event handler)
+// D → tip: server, jen vypíše seznam, map zvládne i server
+// E → tip: server, readFileSync čte soubor, který je na serveru
 
 const Page = () => <h1>Task 14 server-or-client</h1>;
 
