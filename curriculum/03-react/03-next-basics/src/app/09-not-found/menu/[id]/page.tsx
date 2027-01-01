@@ -10,7 +10,7 @@ const Page = async ({ params }: { params: Promise<{ id: string }> }) => {
   const product = products.find((item) => item.id === id);
 
   if (!product) {
-    NotFound();
+    notFound();
   }
   return <h1>{product.name}</h1>;
 };
